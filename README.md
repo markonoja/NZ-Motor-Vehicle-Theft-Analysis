@@ -24,6 +24,9 @@ The analysis integrates three CSV files:
 - stolen_vehicles.csv
 - make_details.csv
 - locations.csv
+- Original source: New Zealand Police
+- Dataset provider: [Maven Analytics](https://mavenanalytics.io/data-playground/motor-vehicle-thefts)
+- Data licence: Public Domain
 
 ## Tools and Technical Skills
 
@@ -50,7 +53,7 @@ The analysis integrates three CSV files:
 
 ## Dashboard Preview
 
-![Dashboard](Images/Dsahboard.png)
+![Dashboard Preview](Images/Dashboard.png)
 
 ## Key Findings
 
@@ -99,9 +102,17 @@ Recorded theft counts do not necessarily establish the probability of theft for 
 
 Observed patterns should not be interpreted as causal relationships without further investigation.
 
+## Acknowledgement
+
+The original project was developed through a guided Excel data analytics tutorial by Freedom Oboh.
+
+I subsequently revisited and refined the project to strengthen its analytical insights, recommendations, dashboard presentation and parameter-based data source management.
+
+Additional analysis focused on comparing regional theft volumes with population-adjusted theft rates to support more informed decision-making.
+
 ## Author
 
-Mark Adikwu Onoja
+Mark Onoja A.
 
 Data Analytics | Monitoring & Evaluation | Reporting Automation | Data Visualisation
 
